@@ -24,6 +24,16 @@ ng build
 
 Output goes to `dist/student-angular-app`.
 
+## Output
+
+Exercise 1 and 2: the app running with the Header, Home, Student and Footer components.
+
+![Exercise 1 and 2 output](images/Exercise1-2-output.png)
+
+Exercise 3: Property Binding output.
+
+![Exercise 3 output](images/Exercise3-output.png)
+
 ## Project structure
 
 | Path | Purpose |
